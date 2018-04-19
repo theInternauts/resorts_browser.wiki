@@ -22,7 +22,6 @@
 - Imports tab delimited files
 - Exports as .xlsx files
 - magnify's image of resort trail for easier viewing
-- SOME data can be edited and exported in an updated file
 
 
 
