@@ -1,5 +1,6 @@
 ## **Angular thoughts**
-- I have no idea how to deploy Angular yet
+- ~~I have no idea how to deploy Angular yet~~
+- **need to unify Resorts and AOA** data types into single data service across the app so a new **Plotly Data service** can be created using the unified data service as a source.
 - can't use router when trying to make a SPA.
 - lifecycle events are less useful in the absence of a router -- **it's possible that I abandoned the router too soon** and caused all of these lifecycle issues for myself.
 - probably need to throttle event handlers in the absence of the desired single-fire lifecycle events
@@ -15,7 +16,7 @@
 
 
 
-## **Extra Challenges Addressed:**
+## **Extras Added and Challenges Addressed:**
 - Creates a view that charts all resort's Lifts, Trails, and Acres data
 - Imports .xls, .xlsx files
 - Imports .csv delimited files
