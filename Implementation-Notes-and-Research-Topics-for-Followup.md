@@ -4,6 +4,8 @@
 - can't use router when trying to make a SPA.
 - lifecycle events are less useful in the absence of a router -- **it's possible that I abandoned the router too soon** and caused all of these lifecycle issues for myself.
 - probably need to throttle event handlers in the absence of the desired single-fire lifecycle events
+- Two Words: Dependency Injection.  Need to do better about that.  The afore mentioned future data services can help with some of that.
+- Should prolly convert Plotly charts into custom Directives so they can be exposed as a sub view with more intuitive data binding.
 - need to rethink _entire_ HTML structure of app to be more HTML5 tag compliant for SEO (and the future of the web in general) -- not sure how much Angular will support this
 - Not liking the global scoping of external scripts included via HTML script tags. The same goes for web fonts
 - what are the best practices for registering JS classes from external libs with Typescript? *Not everything in the world is (or should be) a node module* that's installable via NPM.
